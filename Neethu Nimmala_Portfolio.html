@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neethu Nimmala — B.Tech CSD student portfolio">
+  <title>Neethu Nimmala | Portfolio</title>
+  <style>
+    :root {
+      --bg: #f5f6f2; --ink: #26312d; --muted: #68736d;
+      --accent: #718477; --card: #fff; --line: #e1e6df;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.65;
+    }
+    .wrap { width: min(1080px, 88%); margin: auto; }
+    header {
+      position: sticky; top: 0; background: #fffffff0;
+      backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); z-index: 5;
+    }
+    nav {
+      min-height: 70px; display: flex; align-items: center;
+      justify-content: space-between; gap: 18px;
+    }
+    .brand { font-size: 1.35rem; font-weight: 800; }
+    .brand span, h1 span { color: var(--accent); }
+    .links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .links a { text-decoration: none; color: var(--muted); font-size: .9rem; font-weight: 650; }
+    .hero {
+      padding: 105px 0 95px;
+      background: radial-gradient(circle at 85% 20%, #e7ece5, transparent 32%), linear-gradient(120deg, #ffffff, #f1f4ef);
+    }
+    .eyebrow {
+      display: inline-block; padding: 6px 12px; border-radius: 30px;
+      background: #e8eee7; color: var(--accent); font-size: .76rem;
+      font-weight: 800; letter-spacing: .07em;
+    }
+    h1 { font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1.08; letter-spacing: -.05em; margin: 20px 0 14px; }
+    .lead { max-width: 720px; color: var(--muted); font-size: 1.1rem; }
+    .actions, .pills, .contact-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+    .btn {
+      display: inline-block; padding: 11px 18px; border-radius: 9px;
+      background: var(--accent); color: white; text-decoration: none; font-weight: 700;
+    }
+    .btn.alt { background: white; color: var(--accent); border: 1px solid #d5dfd5; }
+    section { padding: 75px 0; }
+    .title { font-size: 2rem; margin: 0 0 7px; letter-spacing: -.03em; }
+    .sub { color: var(--muted); margin: 0 0 27px; }
+    .grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      padding: 25px; box-shadow: 0 8px 26px #1c254008;
+    }
+    .card p { color: var(--muted); }
+    .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .skill { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 18px; font-weight: 700; }
+    .skill small { display: block; color: var(--muted); font-weight: 400; }
+    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-icon { font-size: 1.8rem; }
+    .pill { background: #edf1eb; color: #596d5e; border-radius: 30px; padding: 5px 10px; font-size: .8rem; font-weight: 650; }
+    .timeline { border-left: 3px solid var(--accent); padding-left: 18px; }
+    footer { background: #29342e; color: #fff; text-align: center; padding: 42px 0; }
+    footer p { color: #d1d9d1; }
+    .contact-links { justify-content: center; }
+    .contact-links a { color: #fff; text-decoration: none; border: 1px solid #657268; padding: 8px 13px; border-radius: 8px; }
+    @media (max-width: 700px) {
+      nav { padding: 12px 0; align-items: flex-start; flex-direction: column; }
+      .links { gap: 13px; }
+      .grid, .skills, .projects { grid-template-columns: 1fr; }
+      .hero { padding: 75px 0; }
+      section { padding: 55px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <div class="brand">Neethu<span>.</span></div>
+      <div class="links">
+        <a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">B.TECH · CSD · ANITS</span>
+        <h1>Hi, I'm <span>Neethu.</span></h1>
+        <p class="lead">
+          I'm Neethu Nimmala, a B.Tech student at Anil Neerukonda Institute of
+          Technology and Sciences. I enjoy learning new technologies, working
+          on practical ideas and collaborating with a team to build useful solutions.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#projects">Explore my projects</a>
+          <a class="btn alt" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2 class="title">About me</h2>
+        <p class="sub">A little about my academic and project journey.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Curious learner. Team contributor.</h3>
+            <p>
+              I'm Neethu Nimmala, pursuing a Bachelor of Technology in CSD at
+              Anil Neerukonda Institute of Technology and Sciences (ANITS).
+              I am interested in exploring technology through hands-on projects,
+              learning programming concepts and solving practical problems.
+            </p>
+          </article>
+          <article class="card">
+            <h3>What I enjoy</h3>
+            <p>Learning, collaborating on projects, exploring hardware-based ideas and turning concepts into practical solutions.</p>
+            <div class="pills">
+              <span class="pill">Teamwork</span>
+              <span class="pill">Problem solving</span>
+              <span class="pill">Learning by building</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2 class="title">Technical skills</h2>
+        <p class="sub">Areas I have been learning and practising.</p>
+        <div class="skills">
+          <div class="skill">C Programming<small>Programming fundamentals</small></div>
+          <div class="skill">Python<small>Programming basics</small></div>
+          <div class="skill">Hardware Projects<small>Hands-on project experience</small></div>
+          <div class="skill">Problem Solving<small>Logical thinking</small></div>
+          <div class="skill">Teamwork<small>Collaborative project work</small></div>
+          <div class="skill">Communication<small>Sharing ideas and working with a team</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2 class="title">Projects</h2>
+        <p class="sub">A project developed as part of my college learning experience.</p>
+        <div class="projects">
+          <article class="card">
+            <div class="project-icon">🌱</div>
+            <h3>Smart Fertilizer Control System</h3>
+            <p><b>Hardware-based college project</b></p>
+            <p>
+              Worked on a Smart Fertilizer Control System using hardware.
+              The project gave me practical experience in developing a
+              technology-based solution as part of a team.
+            </p>
+            <div class="pills">
+              <span class="pill">Hardware</span>
+              <span class="pill">Smart Agriculture</span>
+              <span class="pill">Team Project</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="project-icon">💡</div>
+            <h3>Smart India Hackathon (SIH)</h3>
+            <p><b>Student Innovation</b></p>
+            <p>
+              Participated in Smart India Hackathon with the problem statement
+              “Student Innovation – Ideas that showcase the rich cultural
+              heritage and traditions of India.” Our team was shortlisted
+              for the next round.
+            </p>
+            <div class="pills">
+              <span class="pill">SIH</span>
+              <span class="pill">Innovation</span>
+              <span class="pill">Team Collaboration</span>
+              <span class="pill">Shortlisted — Next Round</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="project-icon">💻</div>
+            <h3>Desktop Expense Tracker GUI</h3>
+            <p><b>Python Mini Project</b></p>
+            <p>
+              Developed a Desktop Expense Tracker GUI as a Python mini project,
+              gaining practical experience in building a desktop application.
+            </p>
+            <div class="pills">
+              <span class="pill">Python</span>
+              <span class="pill">GUI</span>
+              <span class="pill">Mini Project</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <div class="wrap">
+        <h2 class="title">Achievements</h2>
+        <p class="sub">Milestones from my project and innovation journey.</p>
+        <div class="card timeline">
+          <h3>Smart India Hackathon — Shortlisted for the next round</h3>
+          <p>
+            Participated in SIH under the Student Innovation problem statement
+            focused on showcasing India's rich cultural heritage and traditions.
+            Our team advanced to the next round shortlist.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <h2 class="title">Education</h2>
+        <p class="sub">Academic background.</p>
+        <div class="card timeline">
+          <h3>Bachelor of Technology</h3>
+          <p><b>CSD</b></p>
+          <p>Anil Neerukonda Institute of Technology and Sciences (ANITS)</p>
+          <p><b>Academic years: 2025–2029</b></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Let's connect.</h2>
+      <p>Open to learning opportunities, collaboration and new ideas.</p>
+      <p>© 2026 Neethu Nimmala · Personal portfolio</p>
+    </div>
+  </footer>
+</body>
+</html>
